@@ -65,7 +65,10 @@ watch([dragging, elementX], () => {
         ]"
       >
         <div
-          :class="['h-full rounded-full', theme.grayscale ? 'bg-white' : 'bg-main']"
+          :class="[
+            'h-full rounded-full',
+            theme.grayscale ? 'bg-white' : 'bg-main',
+          ]"
           :style="{ width: ((model - min) / (max - min)) * 100 + '%' }"
         ></div>
         <div

@@ -62,7 +62,11 @@ export default async function registerTheme(config) {
       );
     }
     if (conf.fromTo) {
-      const from = hslToRgb(hsl.h, hsl.s === 0 ? hsl.s : baseFrom.s, baseFrom.l);
+      const from = hslToRgb(
+        hsl.h,
+        hsl.s === 0 ? hsl.s : baseFrom.s,
+        baseFrom.l,
+      );
       const to = hslToRgb(hsl.h, hsl.s === 0 ? hsl.s : baseTo.s, baseTo.l);
       document.documentElement.style.setProperty(
         "--from",
